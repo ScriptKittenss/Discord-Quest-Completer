@@ -100,7 +100,7 @@ jobs:
       
       - name: Create artifact for release
         id: create_artifact_for_release
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tauri-win-release
           path: |
@@ -139,7 +139,7 @@ jobs:
           echo "win_build_release_dir=${{ env.win_build_release_dir }}" >> $GITHUB_ENV
 
       - name: Create Build Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         env: 
           win_build_release_dir: ${{ env.win_build_release_dir }}
         with:
