@@ -5,7 +5,7 @@ edition = "2021"
 description = "A background application for Discord rich presence with daemon mode support"
 
 [dependencies]
-eframe = "0.31.1"
+eframe = "0.38.1"
 [[bin]]
 name = "discord-status-app"
 path = "src/main.rs"
