@@ -101,7 +101,7 @@ jobs:
 
       - name: Create artifact for release
         id: create_artifact_for_release
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tauri-win-release
           retention-days: 3
@@ -115,7 +115,7 @@ jobs:
 
       - name: Create artifact (debug)
         id: create_artifact_debug
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tauri-win-debug
           retention-days: 3
@@ -165,7 +165,7 @@ jobs:
           echo "win_build_debug_dir=${{ env.win_build_debug_dir }}" >> $GITHUB_ENV
 
       - name: Upload Debug Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         env: 
           win_build_debug_dir: ${{ env.win_build_debug_dir }}
         with:
@@ -175,7 +175,7 @@ jobs:
             ./build/${{ env.win_build_debug_dir }}
             
       - name: Upload Release Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         env: 
           win_build_release_dir: ${{ env.win_build_release_dir }}
         with:
@@ -185,7 +185,7 @@ jobs:
             ./build/${{ env.win_build_release_dir }}.zip
 
       - name: Upload Debug Bundles (Artifacts)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         env: 
           version: ${{ env.version }}
         with:
@@ -195,7 +195,7 @@ jobs:
             ./tauri-win-debug/bundle/**/*
 
       - name: Upload Release Bundles (Artifacts)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         env: 
           version: ${{ env.version }}
         with:
