@@ -431,6 +431,7 @@ provide<GameActionsProvider>(GameActionsKey, {
             v-if="searchQuery"
             @click="clearSearch"
             class="absolute right-2 top-1/2 -translate-y-1/2 text-zinc-500 hover:text-white text-xs cursor-pointer"
+            aria-label="Clear search"
           >
             ✕
           </button>
@@ -508,6 +509,7 @@ provide<GameActionsProvider>(GameActionsKey, {
           <button
             @click.stop="removeGameFromList(game)"
             class="opacity-0 group-hover:opacity-100 text-zinc-500 hover:text-zinc-200 text-xs px-1 cursor-pointer transition-opacity"
+            :aria-label="`Remove ${game.name} from list`"
             title="Remove"
             v-if="!game.is_running"
           >
