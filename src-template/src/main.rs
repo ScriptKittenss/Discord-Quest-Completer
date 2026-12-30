@@ -10,8 +10,8 @@ fn main() -> eframe::Result {
         ..Default::default()
     };
 
-    eframe::run_simple_native("My egui App", options, move |ctx, _frame| {
-        egui::CentralPanel::default().show(ctx, |ui| {
+    eframe::run_ui_native("My egui App", options, move |ui, _frame| {
+        egui::CentralPanel::default().show(ui, |ui| {
             ui.heading("My egui Application");
 
         });
