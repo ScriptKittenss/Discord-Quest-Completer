@@ -92,9 +92,13 @@ fn build_ui(app: &Application, title_text: &str, start_hidden: bool) {
     let quit_button = Button::with_label("Quit");
     quit_button.set_margin_top(10);
     
-    quit_button.connect_clicked(clone!(@weak window => move |_| {
-        window.close();
-    }));
+    quit_button.connect_clicked(clone!(
+        #[weak]
+        window,
+        move |_| {
+            window.close();
+        },
+    ));
     
     vbox.append(&quit_button);
 
