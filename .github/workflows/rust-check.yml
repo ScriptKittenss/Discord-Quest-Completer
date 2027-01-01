@@ -92,12 +92,17 @@ jobs:
       - name: generate app icons
         run: pnpm icons
 
-      - uses: tauri-apps/tauri-action@v0
+      - uses: tauri-apps/tauri-action@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           args: ${{ matrix.args }}
-          includeDebug: true
+      - name: Build debug bundle (tauri-action v1)
+        uses: tauri-apps/tauri-action@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          args: ${{ matrix.args }} --debug
 
       - name: Create artifact for release
         id: create_artifact_for_release
