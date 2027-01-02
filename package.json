@@ -44,7 +44,7 @@
     "sharp": "^0.35.6",
     "typescript": "~6.0.3",
     "vite": "^6.0.3",
-    "vue-tsc": "^3.4.4"
+    "vue-tsc": "^3.4.5"
   },
   "packageManager": "pnpm@8.15.3+sha256.fc4a49bd609550a41e14d20efbce802a4b892aa4cac877322de2f0924f122991"
 }
