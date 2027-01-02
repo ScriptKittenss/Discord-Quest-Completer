@@ -11,10 +11,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-windows-blue?style=flat-square" alt="Windows" />
+  <img src="https://img.shields.io/badge/platform-windows%20%7C%20linux%20%7C%20macos-blue?style=flat-square" alt="Windows, Linux, macOS" />
   <img src="https://img.shields.io/badge/built_with-Tauri_v2_+_Vue_3-orange?style=flat-square" alt="Tauri + Vue" />
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT" />
-  <img src="https://img.shields.io/badge/release-2026.11.06-crimson?style=flat-square" alt="Release" />
+  <a href="https://github.com/ScriptKittenss/Discord-Quest-Completer/releases"><img src="https://img.shields.io/github/v/release/ScriptKittenss/Discord-Quest-Completer?style=flat-square&color=crimson" alt="Latest release" /></a>
+  <a href="https://github.com/ScriptKittenss/Discord-Quest-Completer/actions/workflows/rust-check.yml"><img src="https://github.com/ScriptKittenss/Discord-Quest-Completer/actions/workflows/rust-check.yml/badge.svg" alt="Checks" /></a>
 </p>
 
 <p align="center">
@@ -25,6 +26,8 @@
 </p>
 
 ---
+
+**New to open source?** Pick a [good first issue](https://github.com/ScriptKittenss/Discord-Quest-Completer/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Preview
 
